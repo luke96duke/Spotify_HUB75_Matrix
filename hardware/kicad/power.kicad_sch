@@ -1,0 +1,924 @@
+(kicad_sch
+  (version 20250114)
+  (generator "codex")
+  (uuid "8bd50b50-8cb1-4f2e-8a11-000000000003")
+  (paper "A4")
+  (title_block (title "Spotify Matrix – Versorgung") (rev "0.1") (comment 1 "Entwicklungsstand"))
+  (lib_symbols
+    (symbol "Connector_Generic:Conn_01x02"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "J"
+			(at 0 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x02"
+			(at 0 -5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "connector"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Conn_01x02_1_1"
+			(rectangle
+				(start -1.27 1.27)
+				(end 1.27 -3.81)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+    (symbol "Connector:USB_A"
+		(pin_names
+			(offset 1.016)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "J"
+			(at -5.08 11.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "USB_A"
+			(at -5.08 8.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 3.81 -1.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 3.81 -1.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "USB Type A connector"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "connector USB"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "USB*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "USB_A_0_1"
+			(rectangle
+				(start -5.08 -7.62)
+				(end 5.08 7.62)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(circle
+				(center -3.81 2.159)
+				(radius 0.635)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy -3.175 2.159) (xy -2.54 2.159) (xy -1.27 3.429) (xy -0.635 3.429)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 2.159) (xy -1.905 2.159) (xy -1.27 0.889) (xy 0 0.889)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.524 4.826)
+				(end -4.318 5.334)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start -1.27 4.572)
+				(end -4.572 5.842)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center -0.635 3.429)
+				(radius 0.381)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start -0.127 -7.62)
+				(end 0.127 -6.858)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 0.254 1.27)
+				(end -0.508 0.508)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.635 2.794) (xy 0.635 1.524) (xy 1.905 2.159) (xy 0.635 2.794)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start 5.08 4.953)
+				(end 4.318 5.207)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 5.08 -0.127)
+				(end 4.318 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 5.08 -2.667)
+				(end 4.318 -2.413)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "USB_A_1_1"
+			(polyline
+				(pts
+					(xy -1.905 2.159) (xy 0.635 2.159)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin power_in line
+				(at 7.62 5.08 180)
+				(length 2.54)
+				(name "VBUS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 7.62 -2.54 180)
+				(length 2.54)
+				(name "D-"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 7.62 0 180)
+				(length 2.54)
+				(name "D+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 -10.16 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -2.54 -10.16 90)
+				(length 2.54)
+				(name "Shield"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "SH"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+    (symbol "Device:C_Polarized"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.635 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C_Polarized"
+			(at 0.635 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0.9652 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarized capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "CP_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "C_Polarized_0_1"
+			(rectangle
+				(start -2.286 0.508)
+				(end 2.286 1.016)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.778 2.286) (xy -0.762 2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 2.794) (xy -1.27 1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 2.286 -0.508)
+				(end -2.286 -1.016)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+		)
+		(symbol "C_Polarized_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+    (symbol "power:PWR_FLAG"
+		(power global)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#FLG"
+			(at 0 1.905 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 0 3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "flag power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "PWR_FLAG_0_0"
+			(pin power_out line
+				(at 0 0 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "PWR_FLAG_0_1"
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+  )
+  (text "Geschützter 5-V-Eingang und getrennte Abgänge" (at 25.400 25.400 0) (effects (font (size 2.4 2.4)) (justify left)) (uuid "73a23e3a-7911-4e13-b457-b49d9e66cef0"))
+  (text "J1 nimmt den geregelten Ausgang eines externen USB-C-Sink-/Schutzmoduls auf." (at 25.400 39.370 0) (effects (font (size 1.6 1.6)) (justify left)) (uuid "a89a3f5a-c21b-4102-85f9-738e674a1433"))
+  (text "Das Modul muss das 5-V-Profil, die verfügbare Stromstufe und den Einschaltstrom kontrollieren." (at 25.400 46.990 0) (effects (font (size 1.6 1.6)) (justify left)) (uuid "a647c9e2-b8cd-48bd-97cb-76df929a7398"))
+  (wire (pts (xy 50.800 74.930) (xy 45.720 74.930)) (stroke (width 0) (type default)) (uuid "a8be6efc-7a61-4fb6-a034-d09f0febda1a"))
+  (global_label "V5_PROTECTED" (shape passive) (at 45.720 74.930 180)
+    (effects (font (size 1 1)) (justify right)) (uuid "135bd053-f396-4dd1-bf1e-34d16362781e")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 45.720 74.930 0) (effects (font (size 1 1)) (hide yes))))
+  (wire (pts (xy 50.800 77.470) (xy 45.720 77.470)) (stroke (width 0) (type default)) (uuid "66540003-85dc-46be-bd4a-f547f0c7f332"))
+  (global_label "GND" (shape passive) (at 45.720 77.470 180)
+    (effects (font (size 1 1)) (justify right)) (uuid "9e849462-1143-47e8-8e55-2674f7e537a4")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 45.720 77.470 0) (effects (font (size 1 1)) (hide yes))))
+  (symbol (lib_id "Connector_Generic:Conn_01x02") (at 55.880 74.930 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid "fccd23e0-a82d-4ee9-bfbd-df32eda07e7d")
+    (property "Reference" "J1" (at 55.880 67.310 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "5 V vom USB-C-Modul" (at 55.880 69.850 0) (effects (font (size 1.27 1.27))))
+    (property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal" (at 55.880 74.930 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "https://www.phoenixcontact.com/en-de/products/pcb-terminal-block-mkds-15-2-508-1715721" (at 55.880 74.930 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (pin "1" (uuid "25f887fc-1fd6-42ee-af3f-f6f6dc5271dc"))
+    (pin "2" (uuid "dea2f51b-4d4f-4aec-b880-8ca3cc28f9d2"))
+    (instances (project "Spotify_Matrix_Carrier" (path "/8bd50b50-8cb1-4f2e-8a11-000000000001/8bd50b50-8cb1-4f2e-8a11-000000000002" (reference "J1") (unit 1))))
+  )
+  (wire (pts (xy 121.920 74.930) (xy 116.840 74.930)) (stroke (width 0) (type default)) (uuid "3bb9b72a-65d0-4346-8211-47e4a87c82fa"))
+  (global_label "V5_PROTECTED" (shape passive) (at 116.840 74.930 180)
+    (effects (font (size 1 1)) (justify right)) (uuid "321e09a7-6555-4017-8ba1-c0343beefcbe")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 116.840 74.930 0) (effects (font (size 1 1)) (hide yes))))
+  (wire (pts (xy 121.920 77.470) (xy 116.840 77.470)) (stroke (width 0) (type default)) (uuid "b38fa256-290d-4f69-929e-2ffbbefd4923"))
+  (global_label "GND" (shape passive) (at 116.840 77.470 180)
+    (effects (font (size 1 1)) (justify right)) (uuid "fe490249-8666-4430-9e41-8020571da968")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 116.840 77.470 0) (effects (font (size 1 1)) (hide yes))))
+  (symbol (lib_id "Connector_Generic:Conn_01x02") (at 127.000 74.930 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid "e04b1edd-fe2c-4170-8c6e-03fe604d5d49")
+    (property "Reference" "J3" (at 127.000 67.310 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "5 V zur Matrix" (at 127.000 69.850 0) (effects (font (size 1.27 1.27))))
+    (property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal" (at 127.000 74.930 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "https://www.phoenixcontact.com/en-de/products/pcb-terminal-block-mkds-15-2-508-1715721" (at 127.000 74.930 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (pin "1" (uuid "01fa52ff-2954-4a10-bc83-3a6885230ab9"))
+    (pin "2" (uuid "fe9e481e-9df3-4b16-9e93-fbd432ebe762"))
+    (instances (project "Spotify_Matrix_Carrier" (path "/8bd50b50-8cb1-4f2e-8a11-000000000001/8bd50b50-8cb1-4f2e-8a11-000000000002" (reference "J3") (unit 1))))
+  )
+  (wire (pts (xy 205.740 67.310) (xy 210.820 67.310)) (stroke (width 0) (type default)) (uuid "99e3f369-e824-4a0b-bb16-124215d0401e"))
+  (global_label "V5_PROTECTED" (shape passive) (at 210.820 67.310 0)
+    (effects (font (size 1 1)) (justify left)) (uuid "9c629844-14e3-426a-9fb8-793a955e0cd0")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 210.820 67.310 0) (effects (font (size 1 1)) (hide yes))))
+  (no_connect (at 205.740 74.930) (uuid "1817c26e-ef8b-4cf8-9b59-a08279115d2f"))
+  (no_connect (at 205.740 72.390) (uuid "15cc6246-ba72-4236-9688-2f43de5d91f6"))
+  (wire (pts (xy 198.120 82.550) (xy 198.120 86.360)) (stroke (width 0) (type default)) (uuid "c5e9a69f-9868-4c02-b163-3e4def4ef5ba"))
+  (wire (pts (xy 198.120 86.360) (xy 203.200 86.360)) (stroke (width 0) (type default)) (uuid "24153603-8370-42e1-bbf2-4ec701a84507"))
+  (global_label "GND" (shape passive) (at 203.200 86.360 0)
+    (effects (font (size 1 1)) (justify left)) (uuid "0c1eb011-1467-4f91-91b1-ecbd9e600bd1")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 203.200 86.360 0) (effects (font (size 1 1)) (hide yes))))
+  (wire (pts (xy 195.580 82.550) (xy 195.580 86.360)) (stroke (width 0) (type default)) (uuid "56fa3f1b-8461-49ff-a6e4-3b519ef3e70a"))
+  (wire (pts (xy 195.580 86.360) (xy 190.500 86.360)) (stroke (width 0) (type default)) (uuid "611b8f9a-2287-474c-9b51-bd083ae41f71"))
+  (global_label "GND" (shape passive) (at 190.500 86.360 180)
+    (effects (font (size 1 1)) (justify right)) (uuid "4dc14856-0a66-4dc9-98d6-7d62706498cf")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 190.500 86.360 0) (effects (font (size 1 1)) (hide yes))))
+  (symbol (lib_id "Connector:USB_A") (at 198.120 72.390 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid "62723029-604d-4b18-b981-409df3c01143")
+    (property "Reference" "J6" (at 198.120 54.610 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "USB zum DevKit" (at 198.120 57.150 0) (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Connector_USB:USB_A_Wuerth_614004134726_Horizontal" (at 198.120 72.390 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "https://www.we-online.com/components/products/datasheet/614004134726.pdf" (at 198.120 72.390 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (pin "1" (uuid "c6f5ca04-b18f-4cd9-a22a-ae6088805486"))
+    (pin "2" (uuid "4606cefa-db5f-4658-bdc4-2578367118d3"))
+    (pin "3" (uuid "0066f880-9f3f-472e-83f3-0a9a7730dad8"))
+    (pin "4" (uuid "33e0ddbd-b015-49bd-8491-168a4cede4d6"))
+    (pin "SH" (uuid "31bb120f-4494-4df7-b629-74e33c8939a9"))
+    (instances (project "Spotify_Matrix_Carrier" (path "/8bd50b50-8cb1-4f2e-8a11-000000000001/8bd50b50-8cb1-4f2e-8a11-000000000002" (reference "J6") (unit 1))))
+  )
+  (wire (pts (xy 104.140 107.950) (xy 104.140 104.140)) (stroke (width 0) (type default)) (uuid "64203215-4ece-46f3-96cc-d98e50650d3e"))
+  (wire (pts (xy 104.140 104.140) (xy 109.220 104.140)) (stroke (width 0) (type default)) (uuid "4a487def-f8e9-4672-b565-0521f75e432a"))
+  (global_label "V5_PROTECTED" (shape passive) (at 109.220 104.140 0)
+    (effects (font (size 1 1)) (justify left)) (uuid "e0f3c9ef-d513-42af-be35-89b6e41025a1")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 109.220 104.140 0) (effects (font (size 1 1)) (hide yes))))
+  (wire (pts (xy 104.140 115.570) (xy 104.140 119.380)) (stroke (width 0) (type default)) (uuid "1a8e0caf-37f3-4b6b-a357-8ff2a8d38bcc"))
+  (wire (pts (xy 104.140 119.380) (xy 109.220 119.380)) (stroke (width 0) (type default)) (uuid "6e492f63-3256-4f20-bc62-555dee3b09e9"))
+  (global_label "GND" (shape passive) (at 109.220 119.380 0)
+    (effects (font (size 1 1)) (justify left)) (uuid "fb888588-f7f1-45ee-90f9-3df8fe81a87f")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 109.220 119.380 0) (effects (font (size 1 1)) (hide yes))))
+  (symbol (lib_id "Device:C_Polarized") (at 104.140 111.760 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid "bbe190c7-e749-454b-8678-5b15e02791ca")
+    (property "Reference" "C1" (at 107.950 110.490 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "470 µF / 10 V" (at 107.950 113.030 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm" (at 104.140 111.760 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "https://na.industrial.panasonic.com/products/capacitors/aluminum-electrolytic-capacitors/lineup/aluminum-electrolytic-capacitors-radial-lead-type/series/83367/model/83627" (at 104.140 111.760 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (pin "1" (uuid "f48bc22f-f09b-458e-9bc1-a0a01b43e0b8"))
+    (pin "2" (uuid "e35c6d4a-230c-41c3-b604-652460de464b"))
+    (instances (project "Spotify_Matrix_Carrier" (path "/8bd50b50-8cb1-4f2e-8a11-000000000001/8bd50b50-8cb1-4f2e-8a11-000000000002" (reference "C1") (unit 1))))
+  )
+  (wire (pts (xy 43.180 106.680) (xy 43.180 110.490)) (stroke (width 0) (type default)) (uuid "5685005e-16d9-438e-b248-4d6126a6a075"))
+  (wire (pts (xy 43.180 110.490) (xy 48.260 110.490)) (stroke (width 0) (type default)) (uuid "23d78135-b33f-4b47-9638-99e61747bb3c"))
+  (global_label "V5_PROTECTED" (shape passive) (at 48.260 110.490 0)
+    (effects (font (size 1 1)) (justify left)) (uuid "53b545e8-97ab-411a-9e15-597f78fe9808")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 48.260 110.490 0) (effects (font (size 1 1)) (hide yes))))
+  (symbol (lib_id "power:PWR_FLAG") (at 43.180 106.680 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid "ff2677e7-a563-42da-bb40-19c6b587dade")
+    (property "Reference" "#FLG01" (at 43.180 99.060 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Value" "PWR_FLAG" (at 43.180 101.600 0) (effects (font (size 1.27 1.27))))
+    (property "Footprint" "" (at 43.180 106.680 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 43.180 106.680 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (pin "1" (uuid "3f43f8ff-2af7-44e9-a8f0-7b8261b7cb51"))
+    (instances (project "Spotify_Matrix_Carrier" (path "/8bd50b50-8cb1-4f2e-8a11-000000000001/8bd50b50-8cb1-4f2e-8a11-000000000002" (reference "#FLG01") (unit 1))))
+  )
+  (wire (pts (xy 43.180 124.460) (xy 43.180 128.270)) (stroke (width 0) (type default)) (uuid "ee2bbeba-4c42-4007-8234-3920f43722c9"))
+  (wire (pts (xy 43.180 128.270) (xy 48.260 128.270)) (stroke (width 0) (type default)) (uuid "12096b71-0ff9-485b-8979-8477a29592b1"))
+  (global_label "GND" (shape passive) (at 48.260 128.270 0)
+    (effects (font (size 1 1)) (justify left)) (uuid "ac4943c3-1faa-4cf9-b56c-1118502261e4")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 48.260 128.270 0) (effects (font (size 1 1)) (hide yes))))
+  (symbol (lib_id "power:PWR_FLAG") (at 43.180 124.460 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid "e1455f6b-a46b-4dc8-802d-7180c9f032be")
+    (property "Reference" "#FLG02" (at 43.180 116.840 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Value" "PWR_FLAG" (at 43.180 119.380 0) (effects (font (size 1.27 1.27))))
+    (property "Footprint" "" (at 43.180 124.460 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 43.180 124.460 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (pin "1" (uuid "8ee3bd86-52d7-40ac-bede-b3aa678494a0"))
+    (instances (project "Spotify_Matrix_Carrier" (path "/8bd50b50-8cb1-4f2e-8a11-000000000001/8bd50b50-8cb1-4f2e-8a11-000000000002" (reference "#FLG02") (unit 1))))
+  )
+  (text "J3 führt den Matrixstrom direkt zur Matrix. J6 speist den USB-C-Anschluss des DevKits per internem Kabel." (at 25.400 144.780 0) (effects (font (size 1.6 1.6)) (justify left)) (uuid "9135d854-8959-4c04-ab9f-1a02f7da45d6"))
+  (text "Zum Programmieren das interne Kabel am DevKit gegen das PC-USB-Kabel tauschen." (at 25.400 152.400 0) (effects (font (size 1.6 1.6)) (justify left)) (uuid "85e468ed-6e74-4c9e-82e5-a6e3a8b8232b"))
+  (text "C1, Schutzmodul, Kabel und Leistungsstecker nach Vollweiß- und Einschaltmessung festlegen." (at 25.400 160.020 0) (effects (font (size 1.6 1.6)) (justify left)) (uuid "77e71f90-4b13-42fe-ae2f-c7013d758fcf"))
+)

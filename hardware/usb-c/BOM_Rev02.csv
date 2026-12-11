@@ -1,0 +1,10 @@
+﻿Referenz;Menge;Bauteil;Herstellerteilenummer;Hinweis;Reichelt-Artikel
+U4 U5;2;Pegelwandler DIP-20;SN74AHCT245N;Reichelt-Alternative 74HCT245 in DIL-20, HUB75-Signalqualität am ersten Aufbau prüfen;74HCT 245
+Q1;1;NPN-Transistor SOT-23;MMBT3904LT1G;Reichelt-Alternative BC847B in SOT-23 mit identischer Pinbelegung;BC 847B INF
+C2 C3;2;100 nF X7R 50 V 0805;CL21B104KBCNNNC;;WAL 0805B104K500
+R1 R2 R3 R5;4;10 kΩ 1 % 0805;RC0805FR-0710KL;;SMD-0805 10,0K
+R4;1;100 kΩ 1 % 0805;RC0805FR-07100KL;;SMD-0805 100K
+J2;1;Wannenstecker gerade 2×8 2,54 mm;D2516-6002-AR;Passender Typ von 3M, alternativ geeigneter 2×8-Wannenstecker;WSL 16G
+J4 J5;2;Buchsenleiste 1×15 2,54 mm;PPTC151LFBN-RC;Reichelt-Alternative: zwei trennbare 1×20-Buchsenleisten auf je 15 Kontakte kürzen;FIS BL1 20 Z
+C1;0;Optional 470 µF 10 V;EEU-FR1A471;Für den ersten Aufbau unbestückt;
+Extern;1;USB-C-PD-Sink mit festem 5-V-/5-A-Vertrag;;Modul und Netzteil gemeinsam prüfen und außen zugänglich montieren;

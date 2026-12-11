@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Spotify_Matrix")(type "KiCad")(uri "${KIPRJMOD}/spotify_matrix.kicad_sym")(options "")(descr "Carrier-specific parts"))
+)

@@ -1,0 +1,14 @@
+Referenz;Menge;Bauteil;Herstellerteilenummer;KiCad-Footprint;Stand
+U4 U5;2;AHCT-Bustransceiver DIP-20;TI SN74AHCT245N;Package_DIP:DIP-20_W7.62mm;Ausgewählt
+Q1;1;NPN-Transistor SOT-23;onsemi MMBT3904LT1G;Package_TO_SOT_SMD:SOT-23;Ausgewählt
+C2 C3;2;100 nF X7R >=16 V;;Capacitor_SMD:C_0805_2012Metric;Spezifikation
+R1 R2 R3 R5;4;10 kΩ 1 %;;Resistor_SMD:R_0805_2012Metric;Spezifikation
+R4;1;100 kΩ 1 %;;Resistor_SMD:R_0805_2012Metric;Spezifikation
+J2;1;IDC-Wannenstecker 2×8 mit 2,54 mm Raster;;Connector_IDC:IDC-Header_2x08_P2.54mm_Vertical;Konkreten Stecker und IDC-Orientierung prüfen
+J4 J5;2;Buchsenleiste 1×15;;Connector_PinSocket_2.54mm:PinSocket_1x15_P2.54mm_Vertical;25,4 mm Reihenabstand nach Foto geschätzt und 1:1 prüfen
+J1 J3;2;Zweipolige 5-V-Schraubklemme 5,08 mm;Phoenix Contact 1715721;TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal;Klemme ausgewählt
+J6;1;Interner USB-A-Stromabgang;Würth 614004134726;Connector_USB:USB_A_Wuerth_614004134726_Horizontal;Mit USB-A-zu-USB-C-Kabel
+C1;1;470 µF / 10 V;Panasonic EEUFR1A471;Capacitor_THT:CP_Radial_D8.0mm_P3.50mm;Wirksamkeit und Einschaltstrom prüfen
+H1–H4;4;M3-Befestigungsbohrung;;MountingHole:MountingHole_3.2mm_M3;Lochbild am Gehäuse prüfen
+TP1–TP5;5;Messpad 1,5 mm;;TestPoint:TestPoint_Pad_D1.5mm;Ausgewählt
+Extern;1;USB-C-Sink-/Schutzmodul mit geregeltem 5-V-Ausgang;;;5-V-Profil, Stromfreigabe und Softstart nach Lastmessung wählen

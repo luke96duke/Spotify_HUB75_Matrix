@@ -1,0 +1,711 @@
+(kicad_sch
+  (version 20250114)
+  (generator "codex")
+  (uuid "8bd50b50-8cb1-4f2e-8a11-000000000009")
+  (paper "A4")
+  (title_block (title "Spotify Matrix – Optionen und Testpunkte") (rev "0.1") (comment 1 "Entwicklungsstand"))
+  (lib_symbols
+    (symbol "Device:R"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "R"
+			(at 2.032 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R"
+			(at 0 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -1.778 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "R res resistor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "R_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "R_0_1"
+			(rectangle
+				(start -1.016 -2.54)
+				(end 1.016 2.54)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+    (symbol "Spotify_Matrix:MMBT3904LT1G"
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "Q"
+			(at 5.08 1.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MMBT3904LT1G"
+			(at 5.08 -1.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 5.08 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.onsemi.com/download/data-sheet/pdf/mmbt3904lt1-d.pdf"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "NPN transistor with base 1, emitter 2 and collector 3, SOT-23"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "NPN"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=B 2=E 3=C"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "BJT"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "MMBT3904LT1G_0_1"
+			(polyline
+				(pts
+					(xy -2.54 0) (xy 0.635 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.635 1.905) (xy 0.635 -1.905)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 1.27 0)
+				(radius 2.8194)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "MMBT3904LT1G_1_1"
+			(polyline
+				(pts
+					(xy 0.635 0.635) (xy 2.54 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.635 -0.635) (xy 2.54 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 -1.778) (xy 1.778 -1.27) (xy 2.286 -2.286) (xy 1.27 -1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(pin input line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "B"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 5.08 270)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+    (symbol "Connector:TestPoint"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.762)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "TP"
+			(at 0 6.858 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 5.08 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 5.08 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "test point tp"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Pin* Test*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "TestPoint_0_1"
+			(circle
+				(center 0 3.302)
+				(radius 0.762)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "TestPoint_1_1"
+			(pin passive line
+				(at 0 0 90)
+				(length 2.54)
+				(name "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+  )
+  (text "Einschaltzustand und Messpunkte" (at 25.400 25.400 0) (effects (font (size 2.4 2.4)) (justify left)) (uuid "137d201c-e401-4e03-895c-f2de259cbc99"))
+  (text "Der Panel-OE-Pull-up hält das Panel dunkel, während die AHCT-Ausgänge hochohmig sind." (at 25.400 39.370 0) (effects (font (size 1.6 1.6)) (justify left)) (uuid "2e7ebb57-bd7f-40ec-ae29-67fb58655474"))
+  (text "Q1 gibt die Wandler frei, sobald die Versorgung des ESP32 anliegt. R1 zieht dessen OE beim Reset hoch." (at 25.400 46.990 0) (effects (font (size 1.6 1.6)) (justify left)) (uuid "581f66fc-6a40-4a0d-9de6-b3ac2f8c3110"))
+  (wire (pts (xy 54.610 76.200) (xy 54.610 72.390)) (stroke (width 0) (type default)) (uuid "2d077aca-860a-49bf-9ce9-f584cf81a351"))
+  (wire (pts (xy 54.610 72.390) (xy 49.530 72.390)) (stroke (width 0) (type default)) (uuid "9c212071-27d7-4725-b458-858bd97282c6"))
+  (global_label "ESP_3V3" (shape passive) (at 49.530 72.390 180)
+    (effects (font (size 1 1)) (justify right)) (uuid "465ffd40-dcc2-44c4-967d-b63fe6d87ce2")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 49.530 72.390 0) (effects (font (size 1 1)) (hide yes))))
+  (wire (pts (xy 54.610 83.820) (xy 54.610 87.630)) (stroke (width 0) (type default)) (uuid "68951944-029f-4569-882f-ec3a43341d0d"))
+  (wire (pts (xy 54.610 87.630) (xy 49.530 87.630)) (stroke (width 0) (type default)) (uuid "41271784-097e-4fbb-9e49-4980b1170ecd"))
+  (global_label "GPIO33" (shape passive) (at 49.530 87.630 180)
+    (effects (font (size 1 1)) (justify right)) (uuid "4de3fa39-aef6-49df-992c-2ded5b2fe1c7")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 49.530 87.630 0) (effects (font (size 1 1)) (hide yes))))
+  (symbol (lib_id "Device:R") (at 54.610 80.010 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid "5cbbd5bc-7cee-428e-a366-04368d8c756e")
+    (property "Reference" "R1" (at 58.420 78.740 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "10 kΩ" (at 58.420 81.280 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 54.610 80.010 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 54.610 80.010 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (pin "1" (uuid "f2f794a2-f5e8-4878-bcf9-677c285e2ea2"))
+    (pin "2" (uuid "3a402ce9-f12c-4b40-a668-1db2ab446357"))
+    (instances (project "Spotify_Matrix_Carrier" (path "/8bd50b50-8cb1-4f2e-8a11-000000000001/8bd50b50-8cb1-4f2e-8a11-000000000008" (reference "R1") (unit 1))))
+  )
+  (wire (pts (xy 101.600 76.200) (xy 101.600 72.390)) (stroke (width 0) (type default)) (uuid "1cae33f3-e9c1-4267-9c73-c13e7bd1da1d"))
+  (wire (pts (xy 101.600 72.390) (xy 96.520 72.390)) (stroke (width 0) (type default)) (uuid "fcfd826b-f133-40e0-820f-4a5eddd31d79"))
+  (global_label "V5_PROTECTED" (shape passive) (at 96.520 72.390 180)
+    (effects (font (size 1 1)) (justify right)) (uuid "4ec926be-6df1-4720-90ec-7c52c114dbd8")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 96.520 72.390 0) (effects (font (size 1 1)) (hide yes))))
+  (wire (pts (xy 101.600 83.820) (xy 101.600 87.630)) (stroke (width 0) (type default)) (uuid "bf0651bf-eaa6-46cd-9dfc-bf338520c617"))
+  (wire (pts (xy 101.600 87.630) (xy 96.520 87.630)) (stroke (width 0) (type default)) (uuid "1c8cd5e3-d4c7-46f3-855c-83bb71badf32"))
+  (global_label "HUB_BUFFER_OE_N" (shape passive) (at 96.520 87.630 180)
+    (effects (font (size 1 1)) (justify right)) (uuid "854c91fd-2198-43ed-a164-fd0f0974133f")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 96.520 87.630 0) (effects (font (size 1 1)) (hide yes))))
+  (symbol (lib_id "Device:R") (at 101.600 80.010 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid "ee4b75d4-f987-440a-9b94-e50629b312dc")
+    (property "Reference" "R2" (at 105.410 78.740 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "10 kΩ" (at 105.410 81.280 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 101.600 80.010 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 101.600 80.010 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (pin "1" (uuid "c19f9dbe-282e-4558-a799-7664e03fc1a7"))
+    (pin "2" (uuid "25e354fe-22d3-4d53-a352-c9aa4dabfc75"))
+    (instances (project "Spotify_Matrix_Carrier" (path "/8bd50b50-8cb1-4f2e-8a11-000000000001/8bd50b50-8cb1-4f2e-8a11-000000000008" (reference "R2") (unit 1))))
+  )
+  (wire (pts (xy 149.860 76.200) (xy 149.860 72.390)) (stroke (width 0) (type default)) (uuid "4c758311-dbe9-47fd-865f-8244590bde47"))
+  (wire (pts (xy 149.860 72.390) (xy 144.780 72.390)) (stroke (width 0) (type default)) (uuid "15aa8ae8-2717-45b1-ba38-e28c211b62fd"))
+  (global_label "ESP_3V3" (shape passive) (at 144.780 72.390 180)
+    (effects (font (size 1 1)) (justify right)) (uuid "c327333d-0f69-442b-b4ba-7967930a4fd4")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 144.780 72.390 0) (effects (font (size 1 1)) (hide yes))))
+  (wire (pts (xy 149.860 83.820) (xy 149.860 87.630)) (stroke (width 0) (type default)) (uuid "f0fd4e38-df50-4426-bfed-14dab274a254"))
+  (wire (pts (xy 149.860 87.630) (xy 144.780 87.630)) (stroke (width 0) (type default)) (uuid "12543848-5243-4d1c-b957-59500c71c0fc"))
+  (global_label "ENABLE_BASE" (shape passive) (at 144.780 87.630 180)
+    (effects (font (size 1 1)) (justify right)) (uuid "b3b62960-2854-44d3-998d-8113a5363daa")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 144.780 87.630 0) (effects (font (size 1 1)) (hide yes))))
+  (symbol (lib_id "Device:R") (at 149.860 80.010 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid "8073a9f8-5cf4-4050-842a-f287e445afb8")
+    (property "Reference" "R3" (at 153.670 78.740 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "10 kΩ" (at 153.670 81.280 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 149.860 80.010 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 149.860 80.010 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (pin "1" (uuid "bd4b6fb3-5aab-4276-a6b8-35ff62fac169"))
+    (pin "2" (uuid "8ed4b5ae-83e0-4a61-b6ec-112fa96e5407"))
+    (instances (project "Spotify_Matrix_Carrier" (path "/8bd50b50-8cb1-4f2e-8a11-000000000001/8bd50b50-8cb1-4f2e-8a11-000000000008" (reference "R3") (unit 1))))
+  )
+  (wire (pts (xy 149.860 109.220) (xy 149.860 105.410)) (stroke (width 0) (type default)) (uuid "d5c1ea34-047e-43fe-a15c-70306aa320ce"))
+  (wire (pts (xy 149.860 105.410) (xy 144.780 105.410)) (stroke (width 0) (type default)) (uuid "521c9762-3d45-478b-9563-f5b6692fb350"))
+  (global_label "ENABLE_BASE" (shape passive) (at 144.780 105.410 180)
+    (effects (font (size 1 1)) (justify right)) (uuid "aab23b5f-c5a2-4d36-a55c-ae19963243e6")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 144.780 105.410 0) (effects (font (size 1 1)) (hide yes))))
+  (wire (pts (xy 149.860 116.840) (xy 149.860 120.650)) (stroke (width 0) (type default)) (uuid "1481edbe-d1a0-4636-8375-5e922885f8d7"))
+  (wire (pts (xy 149.860 120.650) (xy 144.780 120.650)) (stroke (width 0) (type default)) (uuid "01a0426b-e26d-4f13-94ab-3f660d80ef69"))
+  (global_label "GND" (shape passive) (at 144.780 120.650 180)
+    (effects (font (size 1 1)) (justify right)) (uuid "73adea99-e75f-4f00-9aa1-24d6f064db10")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 144.780 120.650 0) (effects (font (size 1 1)) (hide yes))))
+  (symbol (lib_id "Device:R") (at 149.860 113.030 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid "ee91c2e4-1418-4f1a-8725-1712916d353a")
+    (property "Reference" "R4" (at 153.670 111.760 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "100 kΩ" (at 153.670 114.300 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 149.860 113.030 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 149.860 113.030 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (pin "1" (uuid "41d26199-dd9d-4401-8e5f-7a86b61f8360"))
+    (pin "2" (uuid "418522ec-c7ee-4440-81cd-9e5435d06f45"))
+    (instances (project "Spotify_Matrix_Carrier" (path "/8bd50b50-8cb1-4f2e-8a11-000000000001/8bd50b50-8cb1-4f2e-8a11-000000000008" (reference "R4") (unit 1))))
+  )
+  (wire (pts (xy 204.470 96.520) (xy 199.390 96.520)) (stroke (width 0) (type default)) (uuid "16235ace-9a41-4358-acb2-63fa75022b74"))
+  (global_label "ENABLE_BASE" (shape passive) (at 199.390 96.520 180)
+    (effects (font (size 1 1)) (justify right)) (uuid "802baf7d-850c-4f94-9b09-a9796123172f")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 199.390 96.520 0) (effects (font (size 1 1)) (hide yes))))
+  (wire (pts (xy 212.090 101.600) (xy 212.090 105.410)) (stroke (width 0) (type default)) (uuid "0cab7042-61ad-4c93-8523-79aa4f48ff55"))
+  (wire (pts (xy 212.090 105.410) (xy 217.170 105.410)) (stroke (width 0) (type default)) (uuid "888167c1-edd7-437f-bea2-0bc243560199"))
+  (global_label "GND" (shape passive) (at 217.170 105.410 0)
+    (effects (font (size 1 1)) (justify left)) (uuid "b8bca474-a7e7-4d5d-ae37-3609280b9cf5")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 217.170 105.410 0) (effects (font (size 1 1)) (hide yes))))
+  (wire (pts (xy 212.090 91.440) (xy 212.090 87.630)) (stroke (width 0) (type default)) (uuid "387cf176-e5b0-4d43-ad70-4f57851410d0"))
+  (wire (pts (xy 212.090 87.630) (xy 217.170 87.630)) (stroke (width 0) (type default)) (uuid "bccdcc7a-41fd-41cd-ba6a-78a64a25b614"))
+  (global_label "HUB_BUFFER_OE_N" (shape passive) (at 217.170 87.630 0)
+    (effects (font (size 1 1)) (justify left)) (uuid "2bec4863-fcc2-497e-952c-b1fb1cca5fa6")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 217.170 87.630 0) (effects (font (size 1 1)) (hide yes))))
+  (symbol (lib_id "Spotify_Matrix:MMBT3904LT1G") (at 209.550 96.520 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid "6f2d0143-b118-449c-8b0a-fdf5d5c00add")
+    (property "Reference" "Q1" (at 213.360 95.250 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "MMBT3904LT1G" (at 213.360 97.790 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 209.550 96.520 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "https://www.onsemi.com/download/data-sheet/pdf/mmbt3904lt1-d.pdf" (at 209.550 96.520 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (pin "1" (uuid "b5028f4b-ba0f-4860-849c-90a9f182ff26"))
+    (pin "2" (uuid "70c87579-ec43-48bd-a198-22fac2716656"))
+    (pin "3" (uuid "9eb5431e-1765-47e0-8e80-30b883b5721a"))
+    (instances (project "Spotify_Matrix_Carrier" (path "/8bd50b50-8cb1-4f2e-8a11-000000000001/8bd50b50-8cb1-4f2e-8a11-000000000008" (reference "Q1") (unit 1))))
+  )
+  (wire (pts (xy 250.190 76.200) (xy 250.190 72.390)) (stroke (width 0) (type default)) (uuid "1e89c2be-ba91-4abf-a24c-611e2455933d"))
+  (wire (pts (xy 250.190 72.390) (xy 245.110 72.390)) (stroke (width 0) (type default)) (uuid "0174c02d-ec49-4434-b2ef-953e244391d3"))
+  (global_label "V5_PROTECTED" (shape passive) (at 245.110 72.390 180)
+    (effects (font (size 1 1)) (justify right)) (uuid "abebac25-4c56-4be1-a37a-a33a6bfa6f7c")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 245.110 72.390 0) (effects (font (size 1 1)) (hide yes))))
+  (wire (pts (xy 250.190 83.820) (xy 250.190 87.630)) (stroke (width 0) (type default)) (uuid "d5a2fc8b-ab85-4b46-9779-f8d64f8e7e31"))
+  (wire (pts (xy 250.190 87.630) (xy 245.110 87.630)) (stroke (width 0) (type default)) (uuid "72c0591d-03a5-4f28-bdd1-f4acb054569c"))
+  (global_label "HUB_OE" (shape passive) (at 245.110 87.630 180)
+    (effects (font (size 1 1)) (justify right)) (uuid "83afed15-3240-4eae-9e2d-a9c8238baec9")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 245.110 87.630 0) (effects (font (size 1 1)) (hide yes))))
+  (symbol (lib_id "Device:R") (at 250.190 80.010 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid "99842500-1f2c-42e7-8f10-057aa3e3abbc")
+    (property "Reference" "R5" (at 254.000 78.740 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "10 kΩ" (at 254.000 81.280 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 250.190 80.010 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 250.190 80.010 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (pin "1" (uuid "94bd88c1-1ee2-4ddb-b6e6-4aec5f304a24"))
+    (pin "2" (uuid "ea785fa2-de60-4c1f-8d97-b5b1e615f2fc"))
+    (instances (project "Spotify_Matrix_Carrier" (path "/8bd50b50-8cb1-4f2e-8a11-000000000001/8bd50b50-8cb1-4f2e-8a11-000000000008" (reference "R5") (unit 1))))
+  )
+  (text "Messpunkte für den Bring-up" (at 25.400 135.890 0) (effects (font (size 1.8 1.8)) (justify left)) (uuid "96dc5684-26c8-4223-94bf-1e4cf552d072"))
+  (wire (pts (xy 25.400 157.480) (xy 25.400 161.290)) (stroke (width 0) (type default)) (uuid "8005664a-dcd1-4ce2-8027-3f3c6b6f22f2"))
+  (wire (pts (xy 25.400 161.290) (xy 30.480 161.290)) (stroke (width 0) (type default)) (uuid "ff2f023f-a5be-4baa-9641-f4752451d7c0"))
+  (global_label "V5_PROTECTED" (shape passive) (at 30.480 161.290 0)
+    (effects (font (size 1 1)) (justify left)) (uuid "f1ff21f6-10a9-4021-8cdf-3f1908148e1b")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 30.480 161.290 0) (effects (font (size 1 1)) (hide yes))))
+  (symbol (lib_id "Connector:TestPoint") (at 25.400 157.480 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid "162b0844-ccf3-428d-ac60-3572b7e28667")
+    (property "Reference" "TP1" (at 25.400 149.860 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "5 V" (at 25.400 152.400 0) (effects (font (size 1.27 1.27))))
+    (property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm" (at 25.400 157.480 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 25.400 157.480 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (pin "1" (uuid "10410496-7c3a-4c65-92b5-0aecac700adb"))
+    (instances (project "Spotify_Matrix_Carrier" (path "/8bd50b50-8cb1-4f2e-8a11-000000000001/8bd50b50-8cb1-4f2e-8a11-000000000008" (reference "TP1") (unit 1))))
+  )
+  (wire (pts (xy 68.580 157.480) (xy 68.580 161.290)) (stroke (width 0) (type default)) (uuid "9471dbd0-5c13-4f9b-ba8d-9c257d6ba238"))
+  (wire (pts (xy 68.580 161.290) (xy 73.660 161.290)) (stroke (width 0) (type default)) (uuid "8ff67f80-00c7-4566-ab88-d8ea308b73cc"))
+  (global_label "GND" (shape passive) (at 73.660 161.290 0)
+    (effects (font (size 1 1)) (justify left)) (uuid "8c35a796-eeee-4bb9-b32e-b65d57152215")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 73.660 161.290 0) (effects (font (size 1 1)) (hide yes))))
+  (symbol (lib_id "Connector:TestPoint") (at 68.580 157.480 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid "d534ebe7-c2be-4b1c-8a0f-0869d4edcfea")
+    (property "Reference" "TP2" (at 68.580 149.860 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "GND" (at 68.580 152.400 0) (effects (font (size 1.27 1.27))))
+    (property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm" (at 68.580 157.480 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 68.580 157.480 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (pin "1" (uuid "3ecc7f97-8c3f-4709-b81e-93bd2a76e32f"))
+    (instances (project "Spotify_Matrix_Carrier" (path "/8bd50b50-8cb1-4f2e-8a11-000000000001/8bd50b50-8cb1-4f2e-8a11-000000000008" (reference "TP2") (unit 1))))
+  )
+  (wire (pts (xy 111.760 157.480) (xy 111.760 161.290)) (stroke (width 0) (type default)) (uuid "798853c0-7a18-478a-9321-f7c815dcdb2c"))
+  (wire (pts (xy 111.760 161.290) (xy 116.840 161.290)) (stroke (width 0) (type default)) (uuid "69816f5e-9477-4f59-bafb-db43b62f3f10"))
+  (global_label "ESP_3V3" (shape passive) (at 116.840 161.290 0)
+    (effects (font (size 1 1)) (justify left)) (uuid "9ceda2c9-8b48-4458-b75b-e155dee96296")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 116.840 161.290 0) (effects (font (size 1 1)) (hide yes))))
+  (symbol (lib_id "Connector:TestPoint") (at 111.760 157.480 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid "5caf5792-e333-478a-a9de-fad9a2ab57bf")
+    (property "Reference" "TP3" (at 111.760 149.860 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "ESP 3V3" (at 111.760 152.400 0) (effects (font (size 1.27 1.27))))
+    (property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm" (at 111.760 157.480 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 111.760 157.480 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (pin "1" (uuid "344c0996-9296-4d54-9705-3877b7f54ba0"))
+    (instances (project "Spotify_Matrix_Carrier" (path "/8bd50b50-8cb1-4f2e-8a11-000000000001/8bd50b50-8cb1-4f2e-8a11-000000000008" (reference "TP3") (unit 1))))
+  )
+  (wire (pts (xy 154.940 157.480) (xy 154.940 161.290)) (stroke (width 0) (type default)) (uuid "8fb570c7-0e93-47ce-a5a3-54f47680eaf0"))
+  (wire (pts (xy 154.940 161.290) (xy 160.020 161.290)) (stroke (width 0) (type default)) (uuid "c2ba739e-903a-4510-9b5d-ebe9b23acf59"))
+  (global_label "HUB_CLK" (shape passive) (at 160.020 161.290 0)
+    (effects (font (size 1 1)) (justify left)) (uuid "551fab35-fa98-4937-b9d2-8b1ac6408359")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 160.020 161.290 0) (effects (font (size 1 1)) (hide yes))))
+  (symbol (lib_id "Connector:TestPoint") (at 154.940 157.480 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid "2a28c2fa-7f4e-45c4-aa1b-40259f99d62f")
+    (property "Reference" "TP4" (at 154.940 149.860 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "CLK" (at 154.940 152.400 0) (effects (font (size 1.27 1.27))))
+    (property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm" (at 154.940 157.480 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 154.940 157.480 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (pin "1" (uuid "331b453d-8205-4926-81dd-fe65ac4f354a"))
+    (instances (project "Spotify_Matrix_Carrier" (path "/8bd50b50-8cb1-4f2e-8a11-000000000001/8bd50b50-8cb1-4f2e-8a11-000000000008" (reference "TP4") (unit 1))))
+  )
+  (wire (pts (xy 198.120 157.480) (xy 198.120 161.290)) (stroke (width 0) (type default)) (uuid "e6a82781-9437-4d21-acc7-bde7e84765e2"))
+  (wire (pts (xy 198.120 161.290) (xy 203.200 161.290)) (stroke (width 0) (type default)) (uuid "712757f6-36f2-430a-ba45-0f5d0e4b2048"))
+  (global_label "HUB_OE" (shape passive) (at 203.200 161.290 0)
+    (effects (font (size 1 1)) (justify left)) (uuid "729d654e-c616-4022-9d67-01105d52ba76")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 203.200 161.290 0) (effects (font (size 1 1)) (hide yes))))
+  (symbol (lib_id "Connector:TestPoint") (at 198.120 157.480 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid "ebeccf9c-624e-4159-9a27-8dc34ba38053")
+    (property "Reference" "TP5" (at 198.120 149.860 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "OE" (at 198.120 152.400 0) (effects (font (size 1.27 1.27))))
+    (property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm" (at 198.120 157.480 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 198.120 157.480 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (pin "1" (uuid "f883f717-e656-46a4-82db-071e54ceecef"))
+    (instances (project "Spotify_Matrix_Carrier" (path "/8bd50b50-8cb1-4f2e-8a11-000000000001/8bd50b50-8cb1-4f2e-8a11-000000000008" (reference "TP5") (unit 1))))
+  )
+)
